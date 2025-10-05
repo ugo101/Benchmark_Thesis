@@ -1,0 +1,11 @@
+# ignore venv, python cache files, and compiled python files
+venv/
+__pycache__/
+
+# any png files
+*.png
+*.pdf
+*.jpeg
+*.gif
+*.html
+*.mp4
